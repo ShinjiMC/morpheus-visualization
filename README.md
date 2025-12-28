@@ -82,4 +82,14 @@ Turning the database into static json files
   - Why? Allowing us to fix mistakes and try to run the tool again it becomes easier to reproduce.
   - Database is still useless though.
 
-![alt text](image.png)
+![alt text](docs/image.png)
+
+---
+
+## Author
+
+- **Braulio Nayap Maldonado Casilla** - [GitHub Profile](https://github.com/ShinjiMC)
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
